@@ -1,0 +1,396 @@
+{
+  "automatization": {
+    "beginner_regular": {
+      "name": "Present → Simple Past (Regular)",
+      "level": "beginner",
+      "items": [
+        {"start": "I work", "end": "I worked"},
+        {"start": "You play", "end": "You played"},
+        {"start": "She walks", "end": "She walked"},
+        {"start": "He talks", "end": "He talked"},
+        {"start": "We watch", "end": "We watched"},
+        {"start": "They listen", "end": "They listened"},
+        {"start": "I clean", "end": "I cleaned"},
+        {"start": "You cook", "end": "You cooked"},
+        {"start": "She dances", "end": "She danced"},
+        {"start": "He jumps", "end": "He jumped"},
+        {"start": "We study", "end": "We studied"},
+        {"start": "They visit", "end": "They visited"},
+        {"start": "I help", "end": "I helped"},
+        {"start": "You call", "end": "You called"},
+        {"start": "She opens", "end": "She opened"},
+        {"start": "He closes", "end": "He closed"},
+        {"start": "We start", "end": "We started"},
+        {"start": "They finish", "end": "They finished"},
+        {"start": "I look", "end": "I looked"},
+        {"start": "You wash", "end": "You washed"}
+      ]
+    },
+    "beginner_continuous": {
+      "name": "Present → Present Continuous",
+      "level": "beginner",
+      "items": [
+        {"start": "I eat", "end": "I am eating"},
+        {"start": "You read", "end": "You are reading"},
+        {"start": "She writes", "end": "She is writing"},
+        {"start": "He runs", "end": "He is running"},
+        {"start": "We sleep", "end": "We are sleeping"},
+        {"start": "They swim", "end": "They are swimming"},
+        {"start": "I drive", "end": "I am driving"},
+        {"start": "You sing", "end": "You are singing"},
+        {"start": "She sits", "end": "She is sitting"},
+        {"start": "He stands", "end": "He is standing"}
+      ]
+    },
+    "intermediate_irregular": {
+      "name": "Present → Simple Past (Irregular)",
+      "level": "intermediate",
+      "items": [
+        {"start": "I have", "end": "I had"},
+        {"start": "You go", "end": "You went"},
+        {"start": "She comes", "end": "She came"},
+        {"start": "He takes", "end": "He took"},
+        {"start": "We see", "end": "We saw"},
+        {"start": "They eat", "end": "They ate"},
+        {"start": "I give", "end": "I gave"},
+        {"start": "You get", "end": "You got"},
+        {"start": "She makes", "end": "She made"},
+        {"start": "He does", "end": "He did"},
+        {"start": "We know", "end": "We knew"},
+        {"start": "They think", "end": "They thought"},
+        {"start": "I say", "end": "I said"},
+        {"start": "You find", "end": "You found"},
+        {"start": "She feels", "end": "She felt"},
+        {"start": "He leaves", "end": "He left"},
+        {"start": "We bring", "end": "We brought"},
+        {"start": "They buy", "end": "They bought"},
+        {"start": "I break", "end": "I broke"},
+        {"start": "You choose", "end": "You chose"}
+      ]
+    },
+    "intermediate_perfect": {
+      "name": "Present → Present Perfect",
+      "level": "intermediate",
+      "items": [
+        {"start": "I work", "end": "I have worked"},
+        {"start": "You travel", "end": "You have traveled"},
+        {"start": "She studies", "end": "She has studied"},
+        {"start": "He lives", "end": "He has lived"},
+        {"start": "We finish", "end": "We have finished"},
+        {"start": "They start", "end": "They have started"},
+        {"start": "I learn", "end": "I have learned"},
+        {"start": "You visit", "end": "You have visited"},
+        {"start": "She helps", "end": "She has helped"},
+        {"start": "He calls", "end": "He has called"}
+      ]
+    },
+    "intermediate_past_perfect": {
+      "name": "Simple Past → Past Perfect",
+      "level": "intermediate",
+      "items": [
+        {"start": "I worked", "end": "I had worked"},
+        {"start": "You went", "end": "You had gone"},
+        {"start": "She came", "end": "She had come"},
+        {"start": "He took", "end": "He had taken"},
+        {"start": "We saw", "end": "We had seen"},
+        {"start": "They ate", "end": "They had eaten"},
+        {"start": "I gave", "end": "I had given"},
+        {"start": "You got", "end": "You had gotten"},
+        {"start": "She made", "end": "She had made"},
+        {"start": "He did", "end": "He had done"}
+      ]
+    },
+    "advanced_future_perfect": {
+      "name": "Present → Future Perfect",
+      "level": "advanced",
+      "items": [
+        {"start": "I work", "end": "I will have worked"},
+        {"start": "You study", "end": "You will have studied"},
+        {"start": "She travels", "end": "She will have traveled"},
+        {"start": "He finishes", "end": "He will have finished"},
+        {"start": "We complete", "end": "We will have completed"},
+        {"start": "They achieve", "end": "They will have achieved"},
+        {"start": "I develop", "end": "I will have developed"},
+        {"start": "You create", "end": "You will have created"},
+        {"start": "She manages", "end": "She will have managed"},
+        {"start": "He establishes", "end": "He will have established"}
+      ]
+    }
+  },
+  "vocabulary": {
+    "beginner_family": {
+      "name": "Family & Relations",
+      "level": "beginner",
+      "items": [
+        {"english": "Mother", "french": "Mère"},
+        {"english": "Father", "french": "Père"},
+        {"english": "Sister", "french": "Sœur"},
+        {"english": "Brother", "french": "Frère"},
+        {"english": "Child", "french": "Enfant"},
+        {"english": "Baby", "french": "Bébé"},
+        {"english": "Friend", "french": "Ami(e)"},
+        {"english": "Family", "french": "Famille"},
+        {"english": "Parents", "french": "Parents"},
+        {"english": "Grandmother", "french": "Grand-mère"}
+      ]
+    },
+    "beginner_colors": {
+      "name": "Colors",
+      "level": "beginner",
+      "items": [
+        {"english": "Red", "french": "Rouge"},
+        {"english": "Blue", "french": "Bleu"},
+        {"english": "Green", "french": "Vert"},
+        {"english": "Yellow", "french": "Jaune"},
+        {"english": "Black", "french": "Noir"},
+        {"english": "White", "french": "Blanc"},
+        {"english": "Orange", "french": "Orange"},
+        {"english": "Purple", "french": "Violet"},
+        {"english": "Pink", "french": "Rose"},
+        {"english": "Brown", "french": "Marron"}
+      ]
+    },
+    "beginner_animals": {
+      "name": "Animals",
+      "level": "beginner",
+      "items": [
+        {"english": "Dog", "french": "Chien"},
+        {"english": "Cat", "french": "Chat"},
+        {"english": "Bird", "french": "Oiseau"},
+        {"english": "Fish", "french": "Poisson"},
+        {"english": "Horse", "french": "Cheval"},
+        {"english": "Cow", "french": "Vache"},
+        {"english": "Pig", "french": "Cochon"},
+        {"english": "Chicken", "french": "Poule"},
+        {"english": "Mouse", "french": "Souris"},
+        {"english": "Lion", "french": "Lion"}
+      ]
+    },
+    "beginner_food": {
+      "name": "Food",
+      "level": "beginner",
+      "items": [
+        {"english": "Apple", "french": "Pomme"},
+        {"english": "Bread", "french": "Pain"},
+        {"english": "Water", "french": "Eau"},
+        {"english": "Milk", "french": "Lait"},
+        {"english": "Cheese", "french": "Fromage"},
+        {"english": "Meat", "french": "Viande"},
+        {"english": "Rice", "french": "Riz"},
+        {"english": "Fish", "french": "Poisson"},
+        {"english": "Egg", "french": "Œuf"},
+        {"english": "Sugar", "french": "Sucre"}
+      ]
+    },
+    "beginner_body": {
+      "name": "Body Parts",
+      "level": "beginner",
+      "items": [
+        {"english": "Head", "french": "Tête"},
+        {"english": "Eye", "french": "Œil"},
+        {"english": "Ear", "french": "Oreille"},
+        {"english": "Nose", "french": "Nez"},
+        {"english": "Mouth", "french": "Bouche"},
+        {"english": "Hand", "french": "Main"},
+        {"english": "Foot", "french": "Pied"},
+        {"english": "Leg", "french": "Jambe"},
+        {"english": "Arm", "french": "Bras"},
+        {"english": "Hair", "french": "Cheveux"}
+      ]
+    },
+    "intermediate_emotions": {
+      "name": "Emotions & Feelings",
+      "level": "intermediate",
+      "items": [
+        {"english": "Happy", "french": "Heureux"},
+        {"english": "Sad", "french": "Triste"},
+        {"english": "Angry", "french": "En colère"},
+        {"english": "Excited", "french": "Excité"},
+        {"english": "Worried", "french": "Inquiet"},
+        {"english": "Surprised", "french": "Surpris"},
+        {"english": "Confused", "french": "Confus"},
+        {"english": "Proud", "french": "Fier"},
+        {"english": "Jealous", "french": "Jaloux"},
+        {"english": "Grateful", "french": "Reconnaissant"}
+      ]
+    },
+    "intermediate_work": {
+      "name": "Work & Professions",
+      "level": "intermediate",
+      "items": [
+        {"english": "Teacher", "french": "Professeur"},
+        {"english": "Doctor", "french": "Médecin"},
+        {"english": "Engineer", "french": "Ingénieur"},
+        {"english": "Lawyer", "french": "Avocat"},
+        {"english": "Nurse", "french": "Infirmier/ère"},
+        {"english": "Manager", "french": "Directeur"},
+        {"english": "Artist", "french": "Artiste"},
+        {"english": "Writer", "french": "Écrivain"},
+        {"english": "Student", "french": "Étudiant"},
+        {"english": "Employee", "french": "Employé"}
+      ]
+    },
+    "advanced_business": {
+      "name": "Business & Economy",
+      "level": "advanced",
+      "items": [
+        {"english": "Investment", "french": "Investissement"},
+        {"english": "Revenue", "french": "Revenus"},
+        {"english": "Profit", "french": "Profit/Bénéfice"},
+        {"english": "Market", "french": "Marché"},
+        {"english": "Strategy", "french": "Stratégie"},
+        {"english": "Competition", "french": "Concurrence"},
+        {"english": "Negotiation", "french": "Négociation"},
+        {"english": "Partnership", "french": "Partenariat"},
+        {"english": "Acquisition", "french": "Acquisition"},
+        {"english": "Entrepreneurship", "french": "Entrepreneuriat"}
+      ]
+    },
+    "advanced_science": {
+      "name": "Science & Technology",
+      "level": "advanced",
+      "items": [
+        {"english": "Algorithm", "french": "Algorithme"},
+        {"english": "Database", "french": "Base de données"},
+        {"english": "Interface", "french": "Interface"},
+        {"english": "Protocol", "french": "Protocole"},
+        {"english": "Architecture", "french": "Architecture"},
+        {"english": "Implementation", "french": "Implémentation"},
+        {"english": "Optimization", "french": "Optimisation"},
+        {"english": "Methodology", "french": "Méthodologie"},
+        {"english": "Infrastructure", "french": "Infrastructure"},
+        {"english": "Configuration", "french": "Configuration"}
+      ]
+    }
+  },
+  "sharp_smart": {
+    "beginner_ask_if": {
+      "name": "Ask if... (Direct Questions)",
+      "level": "beginner",
+      "items": [
+        {"instruction": "Ask him if you're tired", "answer": "Am I tired?"},
+        {"instruction": "Ask her if you like pizza", "answer": "Do I like pizza?"},
+        {"instruction": "Ask them if you can swim", "answer": "Can I swim?"},
+        {"instruction": "Ask him if you have money", "answer": "Do I have money?"},
+        {"instruction": "Ask her if you are ready", "answer": "Am I ready?"},
+        {"instruction": "Ask them if you know John", "answer": "Do I know John?"},
+        {"instruction": "Ask him if you want coffee", "answer": "Do I want coffee?"},
+        {"instruction": "Ask her if you speak English", "answer": "Do I speak English?"},
+        {"instruction": "Ask them if you live here", "answer": "Do I live here?"},
+        {"instruction": "Ask him if you work today", "answer": "Do I work today?"}
+      ]
+    },
+    "beginner_tell_me": {
+      "name": "Tell me... (Direct Repetition)",
+      "level": "beginner",
+      "items": [
+        {"instruction": "Tell me she is happy", "answer": "She is happy"},
+        {"instruction": "Tell me he likes music", "answer": "He likes music"},
+        {"instruction": "Tell me they are students", "answer": "They are students"},
+        {"instruction": "Tell me it is cold", "answer": "It is cold"},
+        {"instruction": "Tell me you have a car", "answer": "I have a car"},
+        {"instruction": "Tell me she works here", "answer": "She works here"},
+        {"instruction": "Tell me he speaks French", "answer": "He speaks French"},
+        {"instruction": "Tell me they live nearby", "answer": "They live nearby"},
+        {"instruction": "Tell me it costs ten dollars", "answer": "It costs ten dollars"},
+        {"instruction": "Tell me you like chocolate", "answer": "I like chocolate"}
+      ]
+    },
+    "beginner_tell_him": {
+      "name": "Tell him... (Person Change)",
+      "level": "beginner",
+      "items": [
+        {"instruction": "Tell him I am tired", "answer": "He is tired"},
+        {"instruction": "Tell her I like coffee", "answer": "She likes coffee"},
+        {"instruction": "Tell them I have a dog", "answer": "He/She has a dog"},
+        {"instruction": "Tell him I work tomorrow", "answer": "He works tomorrow"},
+        {"instruction": "Tell her I speak Spanish", "answer": "She speaks Spanish"},
+        {"instruction": "Tell them I live in Paris", "answer": "He/She lives in Paris"},
+        {"instruction": "Tell him I need help", "answer": "He needs help"},
+        {"instruction": "Tell her I want pizza", "answer": "She wants pizza"},
+        {"instruction": "Tell them I know the answer", "answer": "He/She knows the answer"},
+        {"instruction": "Tell him I am hungry", "answer": "He is hungry"}
+      ]
+    },
+    "intermediate_varied_tenses": {
+      "name": "Questions with Varied Tenses",
+      "level": "intermediate",
+      "items": [
+        {"instruction": "Ask her if you went yesterday", "answer": "Did I go yesterday?"},
+        {"instruction": "Ask him if you have finished", "answer": "Have I finished?"},
+        {"instruction": "Ask them if you will come", "answer": "Will I come?"},
+        {"instruction": "Ask her if you were sleeping", "answer": "Was I sleeping?"},
+        {"instruction": "Ask him if you had eaten", "answer": "Had I eaten?"},
+        {"instruction": "Ask them if you would help", "answer": "Would I help?"},
+        {"instruction": "Ask her if you can drive", "answer": "Can I drive?"},
+        {"instruction": "Ask him if you should leave", "answer": "Should I leave?"},
+        {"instruction": "Ask them if you might stay", "answer": "Might I stay?"},
+        {"instruction": "Ask her if you could borrow", "answer": "Could I borrow?"}
+      ]
+    },
+    "intermediate_negations": {
+      "name": "Negations & Transformations",
+      "level": "intermediate",
+      "items": [
+        {"instruction": "Tell me he doesn't work", "answer": "He doesn't work"},
+        {"instruction": "Tell her I won't come", "answer": "She won't come"},
+        {"instruction": "Tell him they haven't arrived", "answer": "They haven't arrived"},
+        {"instruction": "Tell me she can't swim", "answer": "She can't swim"},
+        {"instruction": "Tell them I don't understand", "answer": "He/She doesn't understand"},
+        {"instruction": "Tell her we shouldn't go", "answer": "We shouldn't go"},
+        {"instruction": "Tell him I'm not ready", "answer": "He's not ready"},
+        {"instruction": "Tell me they won't accept", "answer": "They won't accept"},
+        {"instruction": "Tell her I haven't decided", "answer": "She hasn't decided"},
+        {"instruction": "Tell them we couldn't find", "answer": "We couldn't find"}
+      ]
+    },
+    "intermediate_indirect": {
+      "name": "Indirect Questions",
+      "level": "intermediate",
+      "items": [
+        {"instruction": "Ask her whether it's working", "answer": "Is it working?"},
+        {"instruction": "Ask him whether you should wait", "answer": "Should I wait?"},
+        {"instruction": "Ask them whether it's possible", "answer": "Is it possible?"},
+        {"instruction": "Ask her whether you can help", "answer": "Can I help?"},
+        {"instruction": "Ask him whether it's correct", "answer": "Is it correct?"},
+        {"instruction": "Ask them whether you may leave", "answer": "May I leave?"},
+        {"instruction": "Ask her whether it will rain", "answer": "Will it rain?"},
+        {"instruction": "Ask him whether you must pay", "answer": "Must I pay?"},
+        {"instruction": "Ask them whether it's necessary", "answer": "Is it necessary?"},
+        {"instruction": "Ask her whether you could try", "answer": "Could I try?"}
+      ]
+    },
+    "advanced_complex_reported": {
+      "name": "Complex Reported Speech",
+      "level": "advanced",
+      "items": [
+        {"instruction": "Say that you have been working", "answer": "I have been working"},
+        {"instruction": "Tell him I would have come", "answer": "He would have come"},
+        {"instruction": "Say that they might have forgotten", "answer": "They might have forgotten"},
+        {"instruction": "Tell her I should have called", "answer": "She should have called"},
+        {"instruction": "Say that you could have helped", "answer": "I could have helped"},
+        {"instruction": "Tell them I must have lost it", "answer": "He/She must have lost it"},
+        {"instruction": "Say that we will have finished", "answer": "We will have finished"},
+        {"instruction": "Tell him I had been studying", "answer": "He had been studying"},
+        {"instruction": "Say that they would be coming", "answer": "They would be coming"},
+        {"instruction": "Tell her I might be traveling", "answer": "She might be traveling"}
+      ]
+    },
+    "advanced_conditionals": {
+      "name": "Conditionals & Hypotheticals",
+      "level": "advanced",
+      "items": [
+        {"instruction": "Ask him if you would go", "answer": "Would I go?"},
+        {"instruction": "Tell me she would have known", "answer": "She would have known"},
+        {"instruction": "Ask her if you could have done", "answer": "Could I have done?"},
+        {"instruction": "Tell him I might have succeeded", "answer": "He might have succeeded"},
+        {"instruction": "Say that you should have tried", "answer": "I should have tried"},
+        {"instruction": "Ask them if you would have agreed", "answer": "Would I have agreed?"},
+        {"instruction": "Tell her I could have managed", "answer": "She could have managed"},
+        {"instruction": "Say that we might have won", "answer": "We might have won"},
+        {"instruction": "Ask him if you should have waited", "answer": "Should I have waited?"},
+        {"instruction": "Tell them I would have understood", "answer": "He/She would have understood"}
+      ]
+    }
+  }
+}
